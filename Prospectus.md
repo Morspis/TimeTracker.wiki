@@ -5,7 +5,7 @@
 
 **Tyler D**: Tyler is a computer science major.
 
-**Suman G**:
+**Suman G**: Suman is a computer science major.
 
 ### Anticipation of Growth Areas
 **Ethan W**:
