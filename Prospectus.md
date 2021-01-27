@@ -1,7 +1,7 @@
 # Team Description
 
 ### Summary of Technical Strengths
-**Ethan W**:
+**Ethan W**: Ethan is a computer science major. He  
 
 **Tyler D**:
 
