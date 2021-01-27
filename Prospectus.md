@@ -1,5 +1,4 @@
 # Team Description
-***
 
 ### Summary of Technical Strengths
 **Ethan W**:
@@ -16,7 +15,6 @@
 **Suman G**:
 
 # Project Description
-***
 
 ### Background
 
@@ -25,6 +23,5 @@
 ### Anticipated Platform / Tooling
 
 # Relevant Ethical Principles
-***
 
 
