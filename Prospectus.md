@@ -1,28 +1,28 @@
 # Team Description
 ***
 
-## Summary of Technical Strengths
-### Ethan W:
+### Summary of Technical Strengths
+**Ethan W**:
 
-### Tyler D:
+**Tyler D**:
 
-### Suman G:
+**Suman G**:
 
-## Anticipation of Growth Areas
-### Ethan W:
+### Anticipation of Growth Areas
+**Ethan W**:
 
-### Tyler D:
+**Tyler D**:
 
-### Suman G:
+**Suman G**:
 
 # Project Description
 ***
 
-## Background
+### Background
 
-## Description of Intended Features/Backlog
+### Description of Intended Features/Backlog
 
-## Anticipated Platform / Tooling
+### Anticipated Platform / Tooling
 
 # Relevant Ethical Principles
 ***
