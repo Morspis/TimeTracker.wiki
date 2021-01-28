@@ -40,12 +40,12 @@ A Web-based interface that will feature:
 
 # Relevant Ethical Principles
 
-***1.01.*** Accept full responsibility for their own work.
-***3.08.*** Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
-***3.10.*** Ensure adequate testing, debugging, and review of software and related documents on which they work.
-***3.11.*** Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
-***3.12.*** Work to develop software and related documents that respect the privacy of those who will be affected by that software.
-***7.02.*** Assist colleagues in professional development.
-***7.03.*** Credit fully the work of others and refrain from taking undue credit.
-***7.04.*** Review the work of others in an objective, candid, and properly-documented way.
-***8.01.*** Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
+**1.01.** Accept full responsibility for their own work.
+**3.08.** Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
+**3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.
+**3.11.** Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+**3.12.** Work to develop software and related documents that respect the privacy of those who will be affected by that software.
+**7.02.** Assist colleagues in professional development.
+**7.03.** Credit fully the work of others and refrain from taking undue credit.
+**7.04.** Review the work of others in an objective, candid, and properly-documented way.
+**8.01.** Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
