@@ -1,3 +1,16 @@
-#started project collaboration 01/26/21 (1.50)
 
-# Design mockups 02/02/2021 (1.50) 
+***
+**01/26/21 (1.50)**
+started project collaboration 
+
+***
+**1/27/2021 (1.5 hours)**
+Finished up writing Prospectus
+
+***
+** 02/02/2021 (1.50)** 
+ Design mockups
+
+***
+
+
