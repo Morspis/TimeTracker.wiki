@@ -6,4 +6,7 @@ Downloaded necessary programs for project.
 Finish prospectus
 Begin work on Feasibility Study
 
-# Total: 3
+### 2/2/21 (1.5 hours)
+Continued work on Feasibility Study
+
+# Total: 4.5 hours
