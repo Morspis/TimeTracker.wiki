@@ -8,7 +8,7 @@ started project collaboration
 Finished up writing Prospectus
 
 ***
-** 02/02/2021 (1.50)** 
+**02/02/2021 (1.50)**
  Design mockups
 
 ***
