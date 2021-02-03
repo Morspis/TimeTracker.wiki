@@ -4,4 +4,7 @@ Started writing development journal and Prospectus. Downloaded missing software 
 ### 1/27/2021 (1.5 hours)
 Finished up writing Prospectus
 
-# Total: 3 hours
+### 2/2/2021 (1.5 hours)
+Began working on Feasibility study, got connected to GV's server
+
+# Total: 4.5 hours
