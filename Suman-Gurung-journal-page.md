@@ -12,5 +12,5 @@ Finished up writing Prospectus
  Design mockups
 
 ***
-
+******Total: 4.5 hours******
 
