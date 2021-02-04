@@ -5,9 +5,6 @@
 
 ### Deliverables
 * [Prospectus](https://github.com/Morspis/TimeTracker/wiki/Prospectus)
+* [Feasibility Study](https://docs.google.com/document/d/1BHCWJwgFFprf7PUHIUwt0R1xNXKo66xEd06jx2Rc9Dg/edit?usp=sharing)
 
-### Journals
-* [Ethan Walser](https://github.com/Morspis/TimeTracker/wiki/Ethan-Walser-Journal)
-* [Tyler Dys](https://github.com/Morspis/TimeTracker/wiki/Tyler-Dys-Journal)
-* [Suman Gurung](https://github.com/Morspis/TimeTracker/wiki/Suman-Gurung-journal-page)
 ### Miscellaneous
