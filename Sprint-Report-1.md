@@ -1,10 +1,10 @@
 Prepared by: Ethan Walser, Tyler Dys, Suman Gurung
 
-###Intended Progress
+### Intended Progress
 
 Insert info here
 
-###Progress Reflection
+### Progress Reflection
 
 Ethan
 
@@ -12,7 +12,7 @@ Tyler
 
 Suman
 
-###Problems Encountered
+### Problems Encountered
 
 Ethan
 
@@ -20,7 +20,7 @@ Tyler
 
 Suman
 
-###Projected Progress
+### Projected Progress
 
 Ethan
 
@@ -28,8 +28,8 @@ Tyler
 
 Suman
 
-###Teamwork Reflections
+### Teamwork Reflections
 
-###Conclusion
+### Conclusion
 
 Overall, the team finished the following items:
