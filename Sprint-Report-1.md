@@ -42,10 +42,10 @@ While our team wasn't as close to the completion of our sprint goals, other outs
 
 Issues Modified for Sprint 2
 
-Get server up and running on Grand Valley’s /studev server
-Create user and admin views for application
-Ability to submit times for a week
-Finish design for front-end of the application
+* Get server up and running on Grand Valley’s /studev server
+* Create user and admin views for application
+* Ability to submit times for a week
+* Finish design for front-end of the application
 
 ### Teamwork Reflections
 The communication and work the team has put in so far has been wonderful for Ethan. He has had job interviews, delivered pizzas, spent time in class and doing biology labs and still found time to do his part of the project. He believes there is a good energy between team members and everyone has been very flexible. Now that Sprint 1 is mainly done, he is pleased with the work they have done so far.
