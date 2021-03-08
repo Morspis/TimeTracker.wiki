@@ -8,4 +8,5 @@
 * [Feasibility Study](https://docs.google.com/document/d/1BHCWJwgFFprf7PUHIUwt0R1xNXKo66xEd06jx2Rc9Dg/edit?usp=sharing)
 * [Feasibility Study Presentation](https://docs.google.com/presentation/d/1-97WbLNxxei2WNin6tj_mfj13XOyqBc4ul7XbnUU-io/edit?usp=sharing)
 * [Sprint 1 Report](https://github.com/Morspis/TimeTracker/wiki/Sprint-Report-1)
+* [Sprint 2 Presentation](https://docs.google.com/presentation/d/1d9iOU8XUo-EEsagP60zErbgP7eGv53GsT9Phjgo0DYQ/edit?usp=sharing)
 ### Miscellaneous
