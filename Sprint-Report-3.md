@@ -36,7 +36,7 @@ Suman is largely in agreement yet again this sprint as his teammates are doing t
 
 ### Update of Burndown Chart
 
-![Sprint 3 Burn Down Chart](https://i.imgur.com/2LLJOGj.png)
+![Sprint 3 Burn Down Chart](https://i.imgur.com/X0DHWNP.png)
 
 Finally, our group is able to show off our burndown chart because they followed the correct steps to make it visible. We worked throughout the first week but weren't able to accomplish things solid enough to qualify as "progress". However, by the second week we were able to work through the previous weekend and complete goals we had set for this sprint. We are happy with our burndown chart because it shows all the hard work we accomplished this sprint as it is nice to have a visual of our productivity. 
 
