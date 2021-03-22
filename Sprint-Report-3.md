@@ -12,11 +12,11 @@ Suman spent this sprint working on a login page for the website. Suman also spen
 
 ### Progress Reflection
 
-Ethan so far has created most of the front-end for the 
+Ethan so far has created most of the front-end for the user and admin side of the application. 
 
 Tyler thinks that 
 
-Suman is very pleased with the progress the team has made so far.
+Suman is very pleased with the progress the team has made so far. He is very pleased with the login page he created and happy it is able to connect to his database that he spent reorganizing this sprint. He is excited to continue polishing the user information page.
 
 ### Problems Encountered
 
@@ -56,4 +56,4 @@ Suman thinks the team is doing well and that good progress is being made. Sprint
 
 ### Conclusion
 
-Overall, the team finished the following items: A connectable MariaDB server, a more polished design of the front page, and a connectable back-end that can receive data from the front page. An admin view was created for the application, users are able to login to the website and their data is saved. Users are also able to submit times. Sprint 4 will mainly be used to polish everything to a presentable form that can be demoed in front of the class. This includes sending an invite link 
+Overall, the team finished the following items: A connectable MariaDB server, a more polished design of the front page, and a connectable back-end that can receive data from the front page. An admin view was created for the application, users are able to login to the website and their data is saved. Users are also able to submit times. Sprint 4 will mainly be used to polish everything to a presentable form that can be demoed in front of the class. They are on a great track to get their Sprint 4 goals accomplished. 
