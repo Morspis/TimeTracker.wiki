@@ -12,15 +12,15 @@ Suman spent this sprint working on a login page for the website. Suman also spen
 
 ### Progress Reflection
 
-Ethan so far has created most of the front-end for the user and admin side of the application. 
+Ethan so far has created most of the front-end for the user and admin side of the application. Progress in the project has continued steadily as things have been working out. Every team member has been on time and at every meeting and has put in extra work when needed, especially Tyler. All of the team members have learned many new skills with the technologies we are using to create our project and we are all very excited to continue working with Angular, NodeJS and MariaDB. Ethan has learned the inner workings of Angular and continues to enjoying working in the environment. 
 
-Tyler thinks that 
+Tyler thinks that we made a good amount of progress in this sprint. We managed to get our login screen functional for our two types of users (user and admin) with proper routing based on roles. We're also using JWT authentication for a basic yet secure authentication method for our application.
 
 Suman is very pleased with the progress the team has made so far. He is very pleased with the login page he created and happy it is able to connect to his database that he spent reorganizing this sprint. He is excited to continue polishing the user information page.
 
 ### Problems Encountered
 
-Ethan had a lot of problems regarding Angulars router modules. Ethan is used to using basic hrefs to get between different pages of websites he develops, however Angular uses router links, something Ethan is unfamiliar with. A great deal of time this sprint was used researching and implementing router links and making sure the website smoothly transitioned between different pages. He made a lot of progress but some animations are still a little strange.
+Ethan had a lot of problems regarding Angular's router modules. Ethan is used to using basic hrefs to get between different pages of websites he develops, however Angular uses router links, something Ethan is unfamiliar with. A great deal of time this sprint was used researching and implementing router links and making sure the website smoothly transitioned between different pages. He made a lot of progress but some animations are still a little strange.
 
 Tyler had an issue reorganizing the code into more manageable pieces this sprint. He spent a lot of time re-organizing so that Suman and Ethan would not be confused when developing.  
 
