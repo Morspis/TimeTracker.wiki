@@ -10,4 +10,5 @@
 * [Sprint 1 Report](https://github.com/Morspis/TimeTracker/wiki/Sprint-Report-1)
 * [Sprint 2 Presentation](https://docs.google.com/presentation/d/1d9iOU8XUo-EEsagP60zErbgP7eGv53GsT9Phjgo0DYQ/edit?usp=sharing)
 * [Sprint 3 Report](https://github.com/Morspis/TimeTracker/wiki/Sprint-Report-3)
+* [Sprint 4 Report](https://docs.google.com/presentation/d/1B6Ec4y_LjC-1NgcN5OQN07Jl5UzE1Lcof-QGdTB6F-8/edit#slide=id.p)
 ### Miscellaneous
