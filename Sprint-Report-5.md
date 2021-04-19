@@ -36,7 +36,7 @@ Suman hopes to have the help screen done and the finalization of the mobile desi
 
 ### Update of Burndown Chart
 
-![Burndown chart](https://imgur.com/82kAYz5)
+![Burndown chart](https://i.imgur.com/82kAYz5.png)
 
 
 
