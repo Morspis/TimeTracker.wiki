@@ -53,6 +53,6 @@ Suman has always found it very easy to communicate with the team and he is able 
 
 ### Conclusion
 
-Overall, the team finished the following items: A connectable MariaDB server, a more polished design of the front page, and a connectable back-end that can receive data from the front page. An admin view was created for the application, users are able to login to the website and their data is saved. Users are also able to submit times. Sprint 4 will mainly be used to polish everything to a presentable form that can be demoed in front of the class. They are on a great track to get their Sprint 4 goals accomplished. 
+Overall, the team finished the following items: A connectable MariaDB server, a more polished design of the front page, and a connectable back-end that can receive data from the front page. An admin view was created for the application, users are able to login to the website and their data is saved. Users are also able to submit times. Although there will not be another sprint we will be using the rest of the time to polish everything to a presentable form that can be demoed in front of faculty. They are on a great track to get their all of their Sprint 5 goals accomplished. 
 
 
