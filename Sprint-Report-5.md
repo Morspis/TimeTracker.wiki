@@ -36,7 +36,7 @@ Suman hopes to have the help screen done and the finalization of the mobile desi
 
 ### Update of Burndown Chart
 
-![Sprint 5 Burn Down Chart](https://imgur.com/adOqOEM)
+![Burndown chart](https://imgur.com/a/8jW8G42)
 
 
 
