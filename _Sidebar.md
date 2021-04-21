@@ -13,5 +13,6 @@
 * [Sprint 4 Presentation](https://docs.google.com/presentation/d/1B6Ec4y_LjC-1NgcN5OQN07Jl5UzE1Lcof-QGdTB6F-8/edit#slide=id.p)
 * [Sprint 5 Report](https://github.com/Morspis/TimeTracker/wiki/Sprint-Report-5)
 * [Abstract Form](https://drive.google.com/file/d/1r-7SJybOdTfY5SUjdIBQ-gqyOeKnq7Lv/view?usp=sharing)
+* [Poster Slides](https://docs.google.com/presentation/d/1geHdO9Kc9dnzNg2z5cc7Ltfn6gcXldw3vP3AJFkSZaU/edit?usp=sharing)
 * [Final Report](https://github.com/Morspis/TimeTracker/wiki/Final-Report)
 ### Miscellaneous
