@@ -15,4 +15,5 @@
 * [Abstract Form](https://drive.google.com/file/d/1r-7SJybOdTfY5SUjdIBQ-gqyOeKnq7Lv/view?usp=sharing)
 * [Poster Slides](https://docs.google.com/presentation/d/1geHdO9Kc9dnzNg2z5cc7Ltfn6gcXldw3vP3AJFkSZaU/edit?usp=sharing)
 * [Final Report](https://github.com/Morspis/TimeTracker/wiki/Final-Report)
+* [Lightning Talk](https://drive.google.com/file/d/1YFE-Y618e2UpXIDc9LVOMCq42lla0Pbh/view?usp=sharing)
 ### Miscellaneous
