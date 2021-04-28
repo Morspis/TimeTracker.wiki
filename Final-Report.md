@@ -1,5 +1,10 @@
 # Abstract
 
+Summa Time is a web application that will allow users to quickly and easily track time
+spent on various tasks and activities. Users will be able to view times logged and progress
+made on projects. Administrators can also use the application to organize teams and retrieve
+reports from users. Data about progress made on projects will be updated and visualized to
+show administrators the work their users have been doing.
 
 # Introduction
 
@@ -49,3 +54,14 @@ Considering all team members weren't completely familiar with the systems we wer
 
 I think that all the team agrees that they grew in this principles area. Getting through the entire process of developing, analyzing and documenting a web application has opened our eyes to the world of development and what it really takes to contribute to a project.
 
+# Teamwork Reflection
+
+Every week, the group would have two to three meetings to spend time developing together, sharing ideas and discussing life. Because of how frequent we met, it was easy to work together as a team. When we weren't meeting, there was always personal communication between group members via discord direct messaging. At the beginning of the semester, we focused on planning and how we would accomplish the task at hand. Most meetings were spent getting the correct software installed and how we would be using it together. It was then decided who would work in certain systems. For example, Tyler worked mainly on the back end doing NodeJS and Ethan spent most of his time doing front end work. This proved to be a very good system because everyone accomplished what they had at hand and most issues were dealt with. If you wish to have a successful capstone project there has to be really good communication, planning and motivation from group members to meet weekly or bi-weekly to discuss issues you are having and the progress you have made.
+
+# Conclusion
+
+By the end of the semester, our team was able to develop a web application that users can log times into. Admins are also able to see who is on their team and manage those group members. To do this the team utilized NodeJS, Angular and MariaDB. These systems all communicated to create a working web application. Users use the front end developed in Angular to log times. That data is then sent using the power of NodeJS and it is stored in a MariaDB database. 
+
+### Major Challenges Encountered
+
+The biggest major challenge that our team had this semester was the lack of knowledge in the systems we were using. The fact none of the group had ever used a MariaDB database or NodeJS 
