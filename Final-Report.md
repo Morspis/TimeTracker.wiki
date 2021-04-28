@@ -8,6 +8,12 @@ show administrators the work their users have been doing.
 
 # Introduction
 
+Before the existence time tracking apps, employers would ask employees to record time themselves, which is limited in many ways. Recording project time manually is not reliable if you do not account for interruptions such as phone calls or talks with colleagues.
+
+In addition to showing how much time you spend on each project so that you can bill your clients accurately, time tracking apps help you keep track of your projects from one easy-to-access location, give your team quick and simple status updates, and improve productivity. According to Google Trends, the last week in April had the highest interest over time for the past year under the search term "free time management apps." It is safe to say that part of the reason for this influx is that more people than ever are working from home because of COVID-19.
+
+Time tracking software and websites are all over the internet and are used by companies to keep track of what employees are doing and bill them for their work. More than 42% of companies in the United States use a time tracking app and that percentage just continues to rise. Studies indicate that using an employee time tracking app reduces the payroll process time by 15%-35% and it reduces total payroll hours by 10%-22%. Our application won't focus on the business side of billing however, and will be focusing strictly on tracking time spent on activities.
+
 
 # Summa Time
 
