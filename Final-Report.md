@@ -33,14 +33,22 @@ We chose to use MariaDB as our database for two reasons. Firstly, MariaDB is a c
 ### Application Organization
 ![Database Organization](https://i.imgur.com/n9KpMFJ.png)
 
-### Front-End
-![Front-End](https://i.imgur.com/C3xOR0f.png)
+Summa-time uses Angular as our front-end platform to serve our users the application. The front-end communicates with our back-end end server via our Express API. The back-end application stores and retrieves data from the MariaDB database using Sequelize to be sent to the front end.
+
+### Home Screen
+![Home Screen](https://i.imgur.com/C3xOR0f.png)
+
+The home screen is where users can submit new 'Times' to track the time they've spent on their projects. A user can click on the desired date and press the plus button to bring up the 'add time' menu.
 
 ### Project Screen
 ![Project Screen](https://i.imgur.com/3aQ6Low.png)
 
+The project screen displays the total amount of time tracked on a given project in the form of a line graph. It also shows the amount of time spent by each individual on the project.
+
 ### Admin Screen
 ![Admin Screen](https://i.imgur.com/L3tnoSP.png)
+
+The admin screen allows project admins to view each individual time tracked on a project, as well as manage the users assigned to said project.
 
 ### Areas of Technical Growth
 
