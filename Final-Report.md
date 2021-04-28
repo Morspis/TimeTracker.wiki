@@ -20,12 +20,26 @@ Time tracking software and websites are all over the internet and are used by co
 
 ### Angular Front-end Application
 
-The front-end of our application was developed in Angular 11. Angular is a great because it is component-based framework for building scalable web applications. This was great for us as we wanted to develop in a component based framework 
+The front-end of our application was developed in Angular 11. Angular is a great because it is component-based framework for building scalable web applications. This was great for us as we wanted to develop in a component based framework with great performance. The feature we liked best from Angular is the seamless transition between web pages. Instead of using hrefs, Angular uses router links which prevents the page from reloading when accessing different pages. This makes our website look clean and high performance. 
 
 ### NodeJS
 
+We decided to use NodeJS as our web server as after a lot of research, found it was the best if we were to communicate between Angular, a back-end application and MariaDB. NodeJS provides the proper data processing, user authentication and database interaction. This platform was necessary 
+
+
 ### MariaDB
 
+### Application Organization
+![Database Organization](https://i.imgur.com/n9KpMFJ.png)
+
+### Front-End
+![Front-End](https://i.imgur.com/C3xOR0f.png)
+
+### Project Screen
+![Project Screen](https://i.imgur.com/3aQ6Low.png)
+
+### Admin Screen
+![Admin Screen](https://i.imgur.com/L3tnoSP.png)
 
 # Software Engineering Code of Ethics and Professional Practice
 
