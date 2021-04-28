@@ -64,4 +64,6 @@ By the end of the semester, our team was able to develop a web application that 
 
 ### Major Challenges Encountered
 
-The biggest major challenge that our team had this semester was the lack of knowledge in the systems we were using. The fact none of the group had ever used a MariaDB database or NodeJS 
+The biggest major challenge that our team had this semester was the lack of knowledge in the systems we were using. The fact none of the group had ever used a MariaDB database or NodeJS really harmed the production of the team. This first part of the semester was spent just learning these systems and I feel that other groups that were familiar with the languages they had were given a bit of a head start. Although this was our biggest challenge, we overcame this by spending hours learning how to use these systems and came out with great skills.
+
+The next major issue is the lack of man power on the team. We believe that having a fourth group member would have significantly improved our work. Bringing in someone to help manage everything that needs to be done would have been tremendous, and they could have had knowledge to share with the team about these systems. We overcame this by working harder, focusing on smaller tasks and looking at realistically what we could accomplish. 
