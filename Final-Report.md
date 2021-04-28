@@ -18,6 +18,15 @@ Time tracking software and websites are all over the internet and are used by co
 # Summa Time
 
 
+### Angular Front-end Application
+
+The front-end of our application was developed in Angular 11. Angular is a great because it is component-based framework for building scalable web applications. This was great for us as we wanted to develop in a component based framework 
+
+### NodeJS
+
+### MariaDB
+
+
 # Software Engineering Code of Ethics and Professional Practice
 
 ### Principle 1: PUBLIC 
