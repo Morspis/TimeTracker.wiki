@@ -67,3 +67,15 @@ By the end of the semester, our team was able to develop a web application that 
 The biggest major challenge that our team had this semester was the lack of knowledge in the systems we were using. The fact none of the group had ever used a MariaDB database or NodeJS really harmed the production of the team. This first part of the semester was spent just learning these systems and I feel that other groups that were familiar with the languages they had were given a bit of a head start. Although this was our biggest challenge, we overcame this by spending hours learning how to use these systems and came out with great skills.
 
 The next major issue is the lack of man power on the team. We believe that having a fourth group member would have significantly improved our work. Bringing in someone to help manage everything that needs to be done would have been tremendous, and they could have had knowledge to share with the team about these systems. We overcame this by working harder, focusing on smaller tasks and looking at realistically what we could accomplish. 
+
+Overall our effort through out the semester stayed consistent and we never gave up. There were many frustrating times where we would all stare at an issue and not be able to solve it, but we communicated and resolved our issues. From these issues we learned valuable lessons and we learned how we each deal with issues. This led to us growing as a team and learning the valuable skill that is debugging.
+
+### Future Work
+
+In order to enhance our application, it would have to be scaled. We don't believe that our application can handle a lot of teams currently so development would have to be put into that. Some features that we wanted such as discord integration would have to be implemented. We would have a team with a strong web application background extend our project into an application that could have a lot more features.
+
+### Keys to Success 
+
+Our team felt that the GVSU curriculum hasn't really prepared us to write a web application. We have done lots of coding in regards to Java, C and C++ but perhaps a class using C# could further enhance our knowledge in the web sphere. The Web Application Development course helped two of our three group members as the third hasn't taken it. We used that knowledge as our foundation for the project. We feel our commitment to our weekly team members and regular communication via discord helped us with our success. Staying motivated throughout the semester was difficult, but we managed to do this by getting through it together and regularly communicating. 
+
+
