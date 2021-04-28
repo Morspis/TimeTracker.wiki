@@ -41,6 +41,10 @@ We decided to use NodeJS as our web server as after a lot of research, found it 
 ### Admin Screen
 ![Admin Screen](https://i.imgur.com/L3tnoSP.png)
 
+### Areas of Technical Growth
+
+The team has made a tremendous amount of technical growth this semester. Looking at things simply, the entire team learned how to use Angular, NodeJS and MariaDB and implement them into a web application. We also learned a lot of Typescript as our Angular is built on it.
+
 # Software Engineering Code of Ethics and Professional Practice
 
 ### Principle 1: PUBLIC 
