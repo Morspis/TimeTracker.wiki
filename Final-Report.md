@@ -26,8 +26,9 @@ The front-end of our application was developed in Angular 11. Angular is a great
 
 We decided to use NodeJS as our web server as after a lot of research, found it was the best if we were to communicate between Angular, a back-end application and MariaDB. NodeJS provides the proper data processing, user authentication and database interaction. This platform was necessary 
 
-
 ### MariaDB
+
+We chose to use MariaDB as our database for two reasons. Firstly, MariaDB is a community driven project based on the MySQL relational database management system. We have previous experience using relational databases and SQL commands. The other factor in our decision was that it was one of two recommended database options for deploying on Grand Valley's studev server.
 
 ### Application Organization
 ![Database Organization](https://i.imgur.com/n9KpMFJ.png)
