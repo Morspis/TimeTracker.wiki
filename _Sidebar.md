@@ -17,4 +17,5 @@
 * [Final Report](https://github.com/Morspis/TimeTracker/wiki/Final-Report)
 * [Lightning Talk](https://drive.google.com/file/d/1YFE-Y618e2UpXIDc9LVOMCq42lla0Pbh/view?usp=sharing)
 * [Final Acceptance](https://drive.google.com/file/d/1ZugI-gWvjnxTuFqSYCX7BKMYPEExVFCZ/view?usp=sharing)
+* [Demo Video](https://drive.google.com/file/d/16vjT4V0GCwKFGxTtOC6J9w-rONf3Lovd/view?usp=sharing)
 
